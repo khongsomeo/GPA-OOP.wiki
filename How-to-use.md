@@ -67,7 +67,7 @@ course3code
 
 Notice that this command uses course code, **not the course's prefix**. To ignore courses with the same prefix, using `--specific` without a prefix.
 
-## Export to `.csv` file format:
+## Export to `.csv` file format
 ```shell
 ./<PROGRAM> --input <GRADE_FILE.csv>
 [--specific <SPECIFIC_COURSES.txt> /
@@ -87,7 +87,7 @@ And eventually this will cause an error message logging to the screen. To ignore
 ./<PROGRAM> --input <GRADE_FILE.csv> [--specific <SPECIFIC_COURSES.txt> / --ignore <IGNORED_COURSES.txt>] [ --csv ] --ignore-parsing-error
 ```
 
-## Ignore textart?
+## Ignore textart
 Sometimes you just want to ignore the textart. Adding `--no-textart` will solve the problem.
 ```shell
 ./<PROGRAM> --input <GRADE_FILE.csv>
