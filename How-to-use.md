@@ -28,7 +28,7 @@ This is because you've already *retaken* the `CSC10001` course, and receive
 # Command-line arguments
 Given that the program has been compiled successfully to `<PROGRAM>.exe`:
 
-## Calculate overall GPA:
+## Calculate overall GPA
 ```shell
 ./<PROGRAM> --input <GRADE_FILE.csv> --gpa
 ```
@@ -38,7 +38,7 @@ or, **without the `--gpa` give the same result**.
 ./<PROGRAM> --input <GRADE_FILE.csv> --gpa
 ```
 
-## Calculate GPA of courses starts with a prefix:
+## Calculate GPA of courses starts with a prefix
 ```shell
 ./<PROGRAM> --input <GRADE_FILE.csv> --specific <SPECIFIC_COURSES.txt>
 ```
