@@ -25,6 +25,9 @@ The program will give this result:
 This is because you've already *retaken* the `CSC10001` course, and receive
 8.5 instead of 10.
 
+## Where can I get my grade.csv?
+You can use this tool [Create grade.csv file](https://github.com/khongsomeo/create-grade-csv). Notice that this requires Python >= 3.7 to run.
+
 # Command-line arguments
 Given that the program has been compiled successfully to `<PROGRAM>.exe`:
 
