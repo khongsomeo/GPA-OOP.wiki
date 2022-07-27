@@ -1,10 +1,10 @@
 # Prerequisites
 Make sure your C++ version >= C++17.
 
-# How-to:
+# How-to
 `git clone` the project, then you'll have some options to compile:
 
-## Using Makefile:
+## Using Makefile
 ```
 make
 ```
