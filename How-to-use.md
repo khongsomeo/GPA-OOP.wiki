@@ -1,3 +1,6 @@
+# Example input
+Example input (19120338.csv), ignore file (ignore.txt), specific file (specific.txt) could be found [here](https://gist.github.com/trhgquan/ce6e4d3d97f906f71c6d51482f7de9a8)
+
 # Input format
 The input `.csv` file should look like this:
 
