@@ -14,7 +14,7 @@ Running tests:
 - For step 2: `Makefile` will copy that new binary to the `tests/` folder.
 - For step 3: The test module `tests/test.pl` will be triggered: first it read the input inside `tests/input/<testname>.inp` then compare with the output inside `tests/output/<testname>.out`. This will run until all test cases are checked and any failed case will break the procedure immediately.
 
-# Code coverage
+# Test coverage
 We support code coverage reports! Just make sure you have `lcov` installed.
 1. `make gcov`
 2. `make init_test`
